@@ -1,5 +1,9 @@
 # Bundle Update Log
 
+## 2026-11-29
+
+* **Add**: Propose IR-6 from `mori://shinzui/madoguchi/plans/8-consume-the-owners-published-typescript-clients-through-a-runtime-bridge`: publish `shomei-ts-client` so Madoguchi can call `GET /v1/auth/me` through a typed client.
+
 ## 2026-11-25
 
 * **Update**: IR-2 was superseded by `mori://shinzui/kikan/okf/improvement-requests/concepts/IR-3`, which carries the diagnostic admission and conformance requirements.
